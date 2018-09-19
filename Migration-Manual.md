@@ -12,4 +12,4 @@ Permission: backpack.migrate
 Usage: /backpack migrate db <target db type (mysql/sqlite/files)>
 
 ### MySQL
-Since MySQL requires a database server the hosts address and credentials must be set and loaded in the config.yml before the migration command is used.
+Since MySQL requires a database server the hosts address and credentials (do not chance the database type) must be set and loaded in the config.yml before the migration command is used.
