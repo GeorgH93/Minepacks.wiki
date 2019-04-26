@@ -2,7 +2,7 @@ With the release of Minecraft 1.13, the storage format has been changed signific
 This page will describe you how to properly upgrade your backpacks to the new format.
 
 ## Requirements:
-* Minepacks V1.18 or newer (but not V2.x or newer)
+* Minepacks V1.18 or newer (but not V2.x)
 * Bukkit/Spigot for MC 1.12.2 or older (only fully tested with 1.12.2)
 
 ## Steps (Minepacks V1.18):
