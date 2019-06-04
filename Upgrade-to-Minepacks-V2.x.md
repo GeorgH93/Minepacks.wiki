@@ -1,4 +1,4 @@
-[pcgfPluginLib]: https://ci.pcgamingfreaks.at/job/PluginLib/
+[pcgfPluginLib]: https://github.com/GeorgH93/PCGF_PluginLib
 [pcgfPluginLibAdvantages]: https://github.com/GeorgH93/Minepacks/wiki/Build-and-Mode-comparison#Advantages-of-using-the-PCGF-PluginLib
 [upgradeOldBackpacks]: https://github.com/GeorgH93/Minepacks/wiki/Upgrade-old-backpacks-to-MC-1.13-and-newer
 
