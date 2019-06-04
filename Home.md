@@ -1,1 +1,1 @@
-Welcome to the Bukkit_Minepacks wiki!
+Welcome to the Minepacks wiki!
