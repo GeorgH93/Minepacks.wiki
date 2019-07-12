@@ -1,8 +1,9 @@
 [pcgfPluginLib]: https://github.com/GeorgH93/PCGF_PluginLib
 [spigot]: https://www.spigotmc.org/resources/19286/
 [bukkit]: http://dev.bukkit.org/bukkit-plugins/minepacks/
+[githubReleases]: https://github.com/GeorgH93/Minepacks/releases
 
-Minepacks v2.0 is available in 3 different builds. And can be run in 2 different modes.
+Minepacks v2 is available in 3 different builds. And can be run in 2 different modes.
 
 ## Modes
 ### Standalone mode
@@ -25,6 +26,7 @@ It requires that the [PCGF PluginLib][pcgfPluginLib] is installed on your server
 
 ### Standalone
 This build only contains the plugin in Standalone mode.
+This builds can be downloaded from the [GitHub releases][githubReleases] page.
 
 ## Advantages of using the PCGF PluginLib
 
