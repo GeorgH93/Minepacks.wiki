@@ -21,7 +21,6 @@ This page contains all the information necessary to successfully upgrade your se
 
 * Dropped support for Java 7
 * Dropped support for Minecraft version older than Minecraft 1.7
-* Dropped support for Cauldron / Uranium based servers
 
 ## Possible upgrades to Minecraft 1.13 or newer in the future
 
