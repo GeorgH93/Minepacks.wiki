@@ -1,23 +1,18 @@
-The table lists all the permissions, their defaults and in which groups they are included.
+Permissions that unlock all commands: atials.command.*, op, *, and atials.*
 
-| Permission                    | Description | Default | backpack.disable | backpack.user | backpack.bypass | backpack.admin | backpack.userBig |
-|:------------------------------|:------------|:--------|:-----------------|:--------------|:----------------|:---------------|:-----------------|
-| backpack.use                  |             | false   | false            | true          |                 |                | true             |
-| backpack.size.1               |             | false   |                  | true          |                 |                |                  |
-| backpack.size.2               |             | false   |                  |               |                 |                |                  |
-| backpack.size.3               |             | false   |                  |               |                 |                |                  |
-| backpack.size.4               |             | false   |                  |               |                 |                |                  |
-| backpack.size.5               |             | false   |                  |               |                 |                |                  |
-| backpack.size.6               |             | false   |                  |               |                 |                | true             |
-| backpack.clean                |             | false   | false            | true          |                 |                | true             |
-| backpack.clean.other          |             | OP      |                  |               |                 | true           |                  |
-| backpack.fullpickup           |             | true    |                  |               |                 |                |                  |
-| backpack.others               |             | OP      | false            |               |                 | true           |                  |
-| backpack.others.edit          |             | OP      |                  |               |                 | true           |                  |
-| backpack.keepOnDeath          |             | OP      | true             |               |                 |                |                  |
-| backpack.noCooldown           |             | OP      |                  |               | true            |                |                  |
-| backpack.ignoreGameMode       |             | OP      |                  |               | true            |                |                  |
-| backpack.ignoreWorldBlacklist |             | OP      |                  |               | true            |                |                  |
-| backpack.update               |             | OP      |                  |               |                 | true           |                  |
-| backpack.reload               |             | OP      |                  |               |                 | true           |                  |
-| backpack.migrate              |             | OP      |                  |               |                 | true           |                  |
+| Command | Description                           | Permission Nodes                      |
+|---------|---------------------------------------|---------------------------------------|
+| /msg    | Message a player                      | atials.command.msg                    |
+| /r      | Reply to the player you messaged last | atials.command.reply                  |
+| /vanish | Vanish into thin air                  | atials.command.vanish                 |
+| /gmc    | Set your gamemode to creative         | atials.gmc | atials.gamemode.creative |
+|         |                                       |                                       |
+|         |                                       |                                       |
+|         |                                       |                                       |
+|         |                                       |                                       |
+|         |                                       |                                       |
+|         |                                       |                                       |
+|         |                                       |                                       |
+|         |                                       |                                       |
+|         |                                       |                                       |
+|         |                                       |                                       |
