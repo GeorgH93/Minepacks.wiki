@@ -9,6 +9,7 @@ The table lists all the permissions, their defaults and in which groups they are
 | backpack.size.4               |             | false   |                  |               |                 |                |                  |
 | backpack.size.5               |             | false   |                  |               |                 |                |                  |
 | backpack.size.6               |             | false   |                  |               |                 |                | true             |
+| backpack.sort                 |             | false   |                  | true          |                 |                |                  |
 | backpack.clean                |             | false   | false            | true          |                 |                | true             |
 | backpack.clean.other          |             | OP      |                  |               |                 | true           |                  |
 | backpack.fullpickup           |             | true    |                  |               |                 |                |                  |
@@ -21,3 +22,5 @@ The table lists all the permissions, their defaults and in which groups they are
 | backpack.update               |             | OP      |                  |               |                 | true           |                  |
 | backpack.reload               |             | OP      |                  |               |                 | true           |                  |
 | backpack.migrate              |             | OP      |                  |               |                 | true           |                  |
+| clearInventory                |             | OP      |                  |               |                 |                |                  |
+| clearInventory.other          |             | OP      |                  |               |                 |                |                  |
