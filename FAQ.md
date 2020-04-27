@@ -4,6 +4,6 @@ If you do not have a permission plugin you can use the [permissions.yml](https:/
 minepacks:
   default: true
   children:
-    backpack.use: true
+    backpack.user: true
     backpack.size.6: true
 ```
