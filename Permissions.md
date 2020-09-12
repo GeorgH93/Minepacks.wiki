@@ -1,3 +1,8 @@
+To use the plugin you have to give your players permissions. It is recommended to use a permissions plugin like GroupManager, PermissionsEx or LuckPerms .
+
+If you do not have a permission plugin you can use [this workaround](https://github.com/GeorgH93/Minepacks/wiki/FAQ#how-can-i-use-the-plugin-without-a-permission-plugin) .
+
+## Permissions:
 The table lists all the permissions, their defaults and in which groups they are included.
 
 | Permission                    | Description                                                         | Default | backpack.disable | backpack.user | backpack.bypass | backpack.admin |
