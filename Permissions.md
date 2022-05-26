@@ -8,7 +8,7 @@ The table lists all the permissions, their defaults and in which groups they are
 | Permission                    | Description                                                         | Default | backpack.disable | backpack.user | backpack.bypass | backpack.admin |
 |:------------------------------|:--------------------------------------------------------------------|:--------|:-----------------|:--------------|:----------------|:---------------|
 | backpack.use                  | Allows the player to use the backpack                               | false   | false            | true          |                 |                |
-| backpack.size.1               | Sets the size of the players backpack to 1 row (will be automatically given if the player has the `backpack.use` permission                      | false   |                  | true          |                 |                |
+| backpack.size.1               | Sets the size of the players backpack to 1 row (will be automatically given if the player has the `backpack.use` permission)                      | false   |                  | true          |                 |                |
 | backpack.size.2               | Sets the size of the players backpack to 2 rows                     | false   |                  |               |                 |                |
 | backpack.size.3               | Sets the size of the players backpack to 3 rows                     | false   |                  |               |                 |                |
 | backpack.size.4               | Sets the size of the players backpack to 4 rows                     | false   |                  |               |                 |                |
